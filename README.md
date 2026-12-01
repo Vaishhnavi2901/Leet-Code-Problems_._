@@ -44,6 +44,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0020-valid-parentheses](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0020-valid-parentheses/) | Easy |
 | [0097-interleaving-string](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0097-interleaving-string/) | Medium |
 | [0224-basic-calculator](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0224-basic-calculator/) | Hard |
+| [0551-student-attendance-record-i](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0551-student-attendance-record-i/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
