@@ -69,6 +69,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0120-triangle](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0120-triangle/) | Medium |
 | [0198-house-robber](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0198-house-robber/) | Medium |
 | [0552-student-attendance-record-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0552-student-attendance-record-ii/) | Hard |
+| [1301-number-of-paths-with-max-score](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1301-number-of-paths-with-max-score/) | Hard |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -132,6 +133,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0724-find-pivot-index](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0724-find-pivot-index/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0973-k-closest-points-to-origin/) | Medium |
+| [1301-number-of-paths-with-max-score](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1301-number-of-paths-with-max-score/) | Hard |
 | [1480-running-sum-of-1d-array](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1480-running-sum-of-1d-array/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -192,6 +194,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0054-spiral-matrix](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
+| [1301-number-of-paths-with-max-score](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1301-number-of-paths-with-max-score/) | Hard |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
