@@ -52,6 +52,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0144-binary-tree-preorder-traversal](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0173-binary-search-tree-iterator](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0173-binary-search-tree-iterator/) | Medium |
 | [0224-basic-calculator](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0224-basic-calculator/) | Hard |
+| [0456-132-pattern](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0456-132-pattern/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -93,6 +94,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0173-binary-search-tree-iterator](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0173-binary-search-tree-iterator/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0456-132-pattern](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0456-132-pattern/) | Medium |
 | [0754-reach-a-number](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0754-reach-a-number/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0875-koko-eating-bananas/) | Medium |
 ## Binary Tree
@@ -123,6 +125,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0238-product-of-array-except-self](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0456-132-pattern](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0456-132-pattern/) | Medium |
 | [0724-find-pivot-index](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0724-find-pivot-index/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0973-k-closest-points-to-origin/) | Medium |
@@ -275,4 +278,12 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0069-sqrtx/) | Easy |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0456-132-pattern](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0456-132-pattern/) | Medium |
+## Ordered Set
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0456-132-pattern](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0456-132-pattern/) | Medium |
 <!---LeetCode Topics End-->
