@@ -120,6 +120,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0033-search-in-rotated-sorted-array](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0039-combination-sum](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0039-combination-sum/) | Medium |
+| [0046-permutations](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0046-permutations/) | Medium |
 | [0054-spiral-matrix](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0078-subsets](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0078-subsets/) | Medium |
@@ -199,6 +200,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0039-combination-sum](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0039-combination-sum/) | Medium |
+| [0046-permutations](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0046-permutations/) | Medium |
 | [0078-subsets](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0078-subsets/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
