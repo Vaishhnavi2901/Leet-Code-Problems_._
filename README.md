@@ -126,6 +126,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0054-spiral-matrix](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0078-subsets](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0078-subsets/) | Medium |
+| [0088-merge-sorted-array](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0088-merge-sorted-array/) | Easy |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0120-triangle](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0120-triangle/) | Medium |
 | [0198-house-robber](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0198-house-robber/) | Medium |
@@ -178,6 +179,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0005-longest-palindromic-substring](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0015-3sum](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0015-3sum/) | Medium |
 | [0027-remove-element](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0027-remove-element/) | Easy |
+| [0088-merge-sorted-array](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0088-merge-sorted-array/) | Easy |
 | [0141-linked-list-cycle](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0141-linked-list-cycle/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0287-find-the-duplicate-number/) | Medium |
 ## Floyd's Cycle Finding Algorithm
@@ -237,6 +239,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0015-3sum/) | Medium |
+| [0088-merge-sorted-array](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0088-merge-sorted-array/) | Easy |
 | [0147-insertion-sort-list](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0147-insertion-sort-list/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Quickselect
