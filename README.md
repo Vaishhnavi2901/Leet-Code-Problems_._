@@ -66,6 +66,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0097-interleaving-string](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0097-interleaving-string/) | Medium |
 | [0120-triangle](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0120-triangle/) | Medium |
 | [0198-house-robber](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0198-house-robber/) | Medium |
+| [0552-student-attendance-record-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0552-student-attendance-record-ii/) | Hard |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
