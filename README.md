@@ -59,6 +59,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0144-binary-tree-preorder-traversal](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0173-binary-search-tree-iterator](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0173-binary-search-tree-iterator/) | Medium |
 | [0224-basic-calculator](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0224-basic-calculator/) | Hard |
+| [0225-implement-stack-using-queues](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0456-132-pattern](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0456-132-pattern/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
@@ -169,6 +170,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0146-lru-cache/) | Medium |
 | [0173-binary-search-tree-iterator](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0173-binary-search-tree-iterator/) | Medium |
+| [0225-implement-stack-using-queues](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0707-design-linked-list](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0707-design-linked-list/) | Medium |
 ## Iterator
 | Problem Name | Difficulty |
@@ -348,4 +350,8 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0014-longest-common-prefix/) | Easy |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0225-implement-stack-using-queues](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0225-implement-stack-using-queues/) | Easy |
 <!---LeetCode Topics End-->
