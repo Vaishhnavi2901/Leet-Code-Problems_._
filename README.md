@@ -21,6 +21,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0009-palindrome-number](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0009-palindrome-number/) | Easy |
 | [0012-integer-to-roman](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0013-roman-to-integer/) | Easy |
+| [0066-plus-one](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0066-plus-one/) | Easy |
 | [0069-sqrtx](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0070-climbing-stairs/) | Easy |
 | [0096-unique-binary-search-trees](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0096-unique-binary-search-trees/) | Medium |
@@ -130,6 +131,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0046-permutations](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0046-permutations/) | Medium |
 | [0054-spiral-matrix](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [0066-plus-one](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0066-plus-one/) | Easy |
 | [0078-subsets](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0078-subsets/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0088-merge-sorted-array/) | Easy |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
