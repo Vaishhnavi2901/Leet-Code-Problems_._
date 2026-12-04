@@ -60,6 +60,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0140-word-break-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0140-word-break-ii/) | Hard |
 | [0224-basic-calculator](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0224-basic-calculator/) | Hard |
 | [0420-strong-password-checker](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0420-strong-password-checker/) | Hard |
+| [0451-sort-characters-by-frequency](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0551-student-attendance-record-i](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0551-student-attendance-record-i/) | Easy |
 | [1447-simplified-fractions](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1447-simplified-fractions/) | Medium |
 ## Stack
@@ -238,6 +239,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0141-linked-list-cycle](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0141-linked-list-cycle/) | Easy |
 | [0146-lru-cache](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0146-lru-cache/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0451-sort-characters-by-frequency](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0781-rabbits-in-forest](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0781-rabbits-in-forest/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Two Pointers
@@ -296,6 +298,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0347-top-k-frequent-elements](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0407-trapping-rain-water-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0407-trapping-rain-water-ii/) | Hard |
 | [0420-strong-password-checker](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0420-strong-password-checker/) | Hard |
+| [0451-sort-characters-by-frequency](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0506-relative-ranks](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0506-relative-ranks/) | Easy |
 | [0743-network-delay-time](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0743-network-delay-time/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0973-k-closest-points-to-origin/) | Medium |
@@ -325,6 +328,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0088-merge-sorted-array](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0088-merge-sorted-array/) | Easy |
 | [0147-insertion-sort-list](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0147-insertion-sort-list/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0451-sort-characters-by-frequency](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0506-relative-ranks](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0506-relative-ranks/) | Easy |
 | [0973-k-closest-points-to-origin](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Quickselect
@@ -472,10 +476,12 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0451-sort-characters-by-frequency](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0451-sort-characters-by-frequency/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0451-sort-characters-by-frequency](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0451-sort-characters-by-frequency/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
