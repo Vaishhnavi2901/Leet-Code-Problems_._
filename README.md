@@ -121,6 +121,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0754-reach-a-number](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0754-reach-a-number/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1201-ugly-number-iii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1201-ugly-number-iii/) | Medium |
+| [1901-find-a-peak-element-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1901-find-a-peak-element-ii/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -176,6 +177,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [1301-number-of-paths-with-max-score](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1301-number-of-paths-with-max-score/) | Hard |
 | [1480-running-sum-of-1d-array](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1514-path-with-maximum-probability](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1514-path-with-maximum-probability/) | Medium |
+| [1901-find-a-peak-element-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1901-find-a-peak-element-ii/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -254,6 +256,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0240-search-a-2d-matrix-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0407-trapping-rain-water-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0407-trapping-rain-water-ii/) | Hard |
 | [1301-number-of-paths-with-max-score](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1301-number-of-paths-with-max-score/) | Hard |
+| [1901-find-a-peak-element-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1901-find-a-peak-element-ii/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
