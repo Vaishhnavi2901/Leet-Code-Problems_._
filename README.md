@@ -175,6 +175,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0973-k-closest-points-to-origin](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1301-number-of-paths-with-max-score](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1301-number-of-paths-with-max-score/) | Hard |
 | [1480-running-sum-of-1d-array](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [1514-path-with-maximum-probability](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -276,6 +277,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0506-relative-ranks](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0506-relative-ranks/) | Easy |
 | [0743-network-delay-time](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0743-network-delay-time/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0973-k-closest-points-to-origin/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Merge Sort
 | Problem Name | Difficulty |
@@ -327,6 +329,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0207-course-schedule/) | Medium |
 | [0743-network-delay-time](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0743-network-delay-time/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1514-path-with-maximum-probability/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -354,10 +357,12 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0743-network-delay-time/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1514-path-with-maximum-probability/) | Medium |
 ## Dijkstra's Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0743-network-delay-time/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1514-path-with-maximum-probability/) | Medium |
 ## Newton's Method
 | Problem Name | Difficulty |
 | ------- | ------- |
