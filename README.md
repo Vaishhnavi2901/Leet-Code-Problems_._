@@ -30,6 +30,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0224-basic-calculator](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0224-basic-calculator/) | Hard |
 | [0342-power-of-four](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0342-power-of-four/) | Easy |
 | [0754-reach-a-number](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0754-reach-a-number/) | Medium |
+| [0781-rabbits-in-forest](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0781-rabbits-in-forest/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1201-ugly-number-iii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1201-ugly-number-iii/) | Medium |
 | [1486-xor-operation-in-an-array](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1486-xor-operation-in-an-array/) | Easy |
@@ -172,6 +173,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0506-relative-ranks](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0506-relative-ranks/) | Easy |
 | [0682-baseball-game](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0682-baseball-game/) | Easy |
 | [0724-find-pivot-index](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0724-find-pivot-index/) | Easy |
+| [0781-rabbits-in-forest](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0781-rabbits-in-forest/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1301-number-of-paths-with-max-score](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1301-number-of-paths-with-max-score/) | Hard |
@@ -222,6 +224,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0141-linked-list-cycle](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0141-linked-list-cycle/) | Easy |
 | [0146-lru-cache](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0146-lru-cache/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0781-rabbits-in-forest](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0781-rabbits-in-forest/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -413,6 +416,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0011-container-with-most-water/) | Medium |
+| [0781-rabbits-in-forest](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0781-rabbits-in-forest/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
