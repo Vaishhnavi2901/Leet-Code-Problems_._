@@ -100,6 +100,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0173-binary-search-tree-iterator](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0173-binary-search-tree-iterator/) | Medium |
+| [0543-diameter-of-binary-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1457-pseudo-palindromic-paths-in-a-binary-tree/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
@@ -131,6 +132,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0173-binary-search-tree-iterator](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0173-binary-search-tree-iterator/) | Medium |
+| [0543-diameter-of-binary-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1457-pseudo-palindromic-paths-in-a-binary-tree/) | Medium |
 ## Array
 | Problem Name | Difficulty |
@@ -189,6 +191,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0207-course-schedule](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0207-course-schedule/) | Medium |
+| [0543-diameter-of-binary-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0743-network-delay-time](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0743-network-delay-time/) | Medium |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1457-pseudo-palindromic-paths-in-a-binary-tree/) | Medium |
 ## Design
@@ -414,4 +417,8 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0416-partition-equal-subset-sum/) | Medium |
+## DP on Trees
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0543-diameter-of-binary-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0543-diameter-of-binary-tree/) | Easy |
 <!---LeetCode Topics End-->
