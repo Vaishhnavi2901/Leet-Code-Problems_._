@@ -13,6 +13,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0146-lru-cache](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0146-lru-cache/) | Medium |
 | [0147-insertion-sort-list](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0147-insertion-sort-list/) | Medium |
 | [0707-design-linked-list](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0707-design-linked-list/) | Medium |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -164,6 +165,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0973-k-closest-points-to-origin](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1301-number-of-paths-with-max-score](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1301-number-of-paths-with-max-score/) | Hard |
 | [1480-running-sum-of-1d-array](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -201,6 +203,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0140-word-break-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0140-word-break-ii/) | Hard |
 | [0141-linked-list-cycle](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0141-linked-list-cycle/) | Easy |
 | [0146-lru-cache](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0146-lru-cache/) | Medium |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -246,6 +249,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0054-spiral-matrix](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0682-baseball-game](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0682-baseball-game/) | Easy |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -254,6 +258,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0506-relative-ranks](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0506-relative-ranks/) | Easy |
 | [0743-network-delay-time](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0743-network-delay-time/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0973-k-closest-points-to-origin/) | Medium |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -343,6 +348,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0456-132-pattern](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0456-132-pattern/) | Medium |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -371,6 +377,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0146-lru-cache/) | Medium |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
