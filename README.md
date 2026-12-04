@@ -80,6 +80,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0120-triangle](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0120-triangle/) | Medium |
 | [0140-word-break-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0140-word-break-ii/) | Hard |
 | [0198-house-robber](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0198-house-robber/) | Medium |
+| [0322-coin-change](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0322-coin-change/) | Medium |
 | [0552-student-attendance-record-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0552-student-attendance-record-ii/) | Hard |
 | [1301-number-of-paths-with-max-score](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1301-number-of-paths-with-max-score/) | Hard |
 ## Tree
@@ -148,6 +149,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0238-product-of-array-except-self](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0322-coin-change](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0322-coin-change/) | Medium |
 | [0407-trapping-rain-water-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0407-trapping-rain-water-ii/) | Hard |
 | [0456-132-pattern](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0456-132-pattern/) | Medium |
 | [0682-baseball-game](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0682-baseball-game/) | Easy |
@@ -280,6 +282,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0207-course-schedule/) | Medium |
+| [0322-coin-change](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0322-coin-change/) | Medium |
 | [0407-trapping-rain-water-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0407-trapping-rain-water-ii/) | Hard |
 | [0743-network-delay-time](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0743-network-delay-time/) | Medium |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1457-pseudo-palindromic-paths-in-a-binary-tree/) | Medium |
@@ -373,4 +376,12 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0225-implement-stack-using-queues/) | Easy |
+## Knapsack Problem
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0322-coin-change](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0322-coin-change/) | Medium |
+## Complete Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0322-coin-change](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0322-coin-change/) | Medium |
 <!---LeetCode Topics End-->
