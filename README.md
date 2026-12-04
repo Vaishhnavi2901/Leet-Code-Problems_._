@@ -33,6 +33,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0781-rabbits-in-forest](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0781-rabbits-in-forest/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1201-ugly-number-iii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1201-ugly-number-iii/) | Medium |
+| [1447-simplified-fractions](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1447-simplified-fractions/) | Medium |
 | [1486-xor-operation-in-an-array](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1486-xor-operation-in-an-array/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
@@ -57,6 +58,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0140-word-break-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0140-word-break-ii/) | Hard |
 | [0224-basic-calculator](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0224-basic-calculator/) | Hard |
 | [0551-student-attendance-record-i](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0551-student-attendance-record-i/) | Easy |
+| [1447-simplified-fractions](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1447-simplified-fractions/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -397,6 +399,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1201-ugly-number-iii/) | Medium |
+| [1447-simplified-fractions](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1447-simplified-fractions/) | Medium |
 ## Least Common Multiple
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -405,10 +408,12 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1201-ugly-number-iii/) | Medium |
+| [1447-simplified-fractions](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1447-simplified-fractions/) | Medium |
 ## Greatest Common Divisor
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1201-ugly-number-iii/) | Medium |
+| [1447-simplified-fractions](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1447-simplified-fractions/) | Medium |
 ## Inclusion-Exclusion Principle
 | Problem Name | Difficulty |
 | ------- | ------- |
