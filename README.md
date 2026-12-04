@@ -179,6 +179,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0198-house-robber](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0198-house-robber/) | Medium |
 | [0200-number-of-islands](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0200-number-of-islands/) | Medium |
+| [0217-contains-duplicate](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0217-contains-duplicate/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0287-find-the-duplicate-number/) | Medium |
@@ -243,6 +244,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0140-word-break-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0140-word-break-ii/) | Hard |
 | [0141-linked-list-cycle](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0141-linked-list-cycle/) | Easy |
 | [0146-lru-cache](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0146-lru-cache/) | Medium |
+| [0217-contains-duplicate](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0217-contains-duplicate/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0781-rabbits-in-forest](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0781-rabbits-in-forest/) | Medium |
@@ -335,6 +337,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0049-group-anagrams](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0049-group-anagrams/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0088-merge-sorted-array/) | Easy |
 | [0147-insertion-sort-list](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0147-insertion-sort-list/) | Medium |
+| [0217-contains-duplicate](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0217-contains-duplicate/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0506-relative-ranks](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0506-relative-ranks/) | Easy |
