@@ -59,6 +59,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0139-word-break](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0139-word-break/) | Medium |
 | [0140-word-break-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0140-word-break-ii/) | Hard |
 | [0224-basic-calculator](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0224-basic-calculator/) | Hard |
+| [0420-strong-password-checker](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0420-strong-password-checker/) | Hard |
 | [0551-student-attendance-record-i](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0551-student-attendance-record-i/) | Easy |
 | [1447-simplified-fractions](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1447-simplified-fractions/) | Medium |
 ## Stack
@@ -294,6 +295,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0023-merge-k-sorted-lists](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0407-trapping-rain-water-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0407-trapping-rain-water-ii/) | Hard |
+| [0420-strong-password-checker](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0420-strong-password-checker/) | Hard |
 | [0506-relative-ranks](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0506-relative-ranks/) | Easy |
 | [0743-network-delay-time](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0743-network-delay-time/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0973-k-closest-points-to-origin/) | Medium |
@@ -437,6 +439,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0011-container-with-most-water/) | Medium |
+| [0420-strong-password-checker](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0420-strong-password-checker/) | Hard |
 | [0781-rabbits-in-forest](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0781-rabbits-in-forest/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
