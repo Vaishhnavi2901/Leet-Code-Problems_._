@@ -8,6 +8,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0002-add-two-numbers/) | Medium |
 | [0023-merge-k-sorted-lists](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0023-merge-k-sorted-lists/) | Hard |
+| [0086-partition-list](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0086-partition-list/) | Medium |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0141-linked-list-cycle](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0141-linked-list-cycle/) | Easy |
 | [0146-lru-cache](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0146-lru-cache/) | Medium |
@@ -240,6 +241,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0015-3sum](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0015-3sum/) | Medium |
 | [0027-remove-element](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0027-remove-element/) | Easy |
 | [0042-trapping-rain-water](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0042-trapping-rain-water/) | Hard |
+| [0086-partition-list](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0086-partition-list/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0088-merge-sorted-array/) | Easy |
 | [0141-linked-list-cycle](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0141-linked-list-cycle/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0287-find-the-duplicate-number/) | Medium |
