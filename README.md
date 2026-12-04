@@ -94,6 +94,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0096-unique-binary-search-trees](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0098-validate-binary-search-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0099-recover-binary-search-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0099-recover-binary-search-tree/) | Medium |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
@@ -124,6 +125,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0096-unique-binary-search-trees](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0098-validate-binary-search-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0099-recover-binary-search-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0099-recover-binary-search-tree/) | Medium |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
@@ -182,6 +184,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | ------- | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0099-recover-binary-search-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0099-recover-binary-search-tree/) | Medium |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0207-course-schedule](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0207-course-schedule/) | Medium |
 | [0743-network-delay-time](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0743-network-delay-time/) | Medium |
@@ -296,6 +299,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0207-course-schedule](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0207-course-schedule/) | Medium |
 | [0322-coin-change](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0322-coin-change/) | Medium |
 | [0407-trapping-rain-water-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0407-trapping-rain-water-ii/) | Hard |
