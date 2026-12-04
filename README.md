@@ -14,6 +14,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0146-lru-cache](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0146-lru-cache/) | Medium |
 | [0147-insertion-sort-list](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0147-insertion-sort-list/) | Medium |
 | [0707-design-linked-list](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0707-design-linked-list/) | Medium |
+| [0876-middle-of-the-linked-list](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -263,6 +264,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0088-merge-sorted-array](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0088-merge-sorted-array/) | Easy |
 | [0141-linked-list-cycle](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0141-linked-list-cycle/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0876-middle-of-the-linked-list](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
