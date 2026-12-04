@@ -64,6 +64,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0139-word-break](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0139-word-break/) | Medium |
 | [0140-word-break-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0140-word-break-ii/) | Hard |
 | [0224-basic-calculator](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0224-basic-calculator/) | Hard |
+| [0242-valid-anagram](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0242-valid-anagram/) | Easy |
 | [0420-strong-password-checker](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0420-strong-password-checker/) | Hard |
 | [0451-sort-characters-by-frequency](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0551-student-attendance-record-i](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0551-student-attendance-record-i/) | Easy |
@@ -253,6 +254,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0141-linked-list-cycle](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0141-linked-list-cycle/) | Easy |
 | [0146-lru-cache](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0146-lru-cache/) | Medium |
 | [0217-contains-duplicate](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0217-contains-duplicate/) | Easy |
+| [0242-valid-anagram](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0781-rabbits-in-forest](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0781-rabbits-in-forest/) | Medium |
@@ -348,6 +350,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0088-merge-sorted-array](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0088-merge-sorted-array/) | Easy |
 | [0147-insertion-sort-list](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0147-insertion-sort-list/) | Medium |
 | [0217-contains-duplicate](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0217-contains-duplicate/) | Easy |
+| [0242-valid-anagram](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0506-relative-ranks](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0506-relative-ranks/) | Easy |
