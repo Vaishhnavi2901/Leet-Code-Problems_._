@@ -81,6 +81,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0140-word-break-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0140-word-break-ii/) | Hard |
 | [0198-house-robber](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0198-house-robber/) | Medium |
 | [0322-coin-change](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0322-coin-change/) | Medium |
+| [0416-partition-equal-subset-sum](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0552-student-attendance-record-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0552-student-attendance-record-ii/) | Hard |
 | [1301-number-of-paths-with-max-score](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1301-number-of-paths-with-max-score/) | Hard |
 ## Tree
@@ -151,6 +152,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0287-find-the-duplicate-number](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0322-coin-change](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0322-coin-change/) | Medium |
 | [0407-trapping-rain-water-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0407-trapping-rain-water-ii/) | Hard |
+| [0416-partition-equal-subset-sum](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0456-132-pattern](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0456-132-pattern/) | Medium |
 | [0682-baseball-game](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0682-baseball-game/) | Easy |
 | [0724-find-pivot-index](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0724-find-pivot-index/) | Easy |
@@ -380,8 +382,13 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0322-coin-change](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0322-coin-change/) | Medium |
+| [0416-partition-equal-subset-sum](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0416-partition-equal-subset-sum/) | Medium |
 ## Complete Knapsack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0322-coin-change](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0322-coin-change/) | Medium |
+## 0-1 Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0416-partition-equal-subset-sum](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0416-partition-equal-subset-sum/) | Medium |
 <!---LeetCode Topics End-->
