@@ -217,6 +217,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0543-diameter-of-binary-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0743-network-delay-time](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0743-network-delay-time/) | Medium |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1457-pseudo-palindromic-paths-in-a-binary-tree/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -351,12 +352,14 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0407-trapping-rain-water-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0407-trapping-rain-water-ii/) | Hard |
 | [0743-network-delay-time](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0743-network-delay-time/) | Medium |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1457-pseudo-palindromic-paths-in-a-binary-tree/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0207-course-schedule/) | Medium |
 | [0743-network-delay-time](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0743-network-delay-time/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1514-path-with-maximum-probability/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -486,6 +489,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0200-number-of-islands/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Range Minimum/Maximum Query
 | Problem Name | Difficulty |
 | ------- | ------- |
