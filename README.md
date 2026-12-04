@@ -25,6 +25,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0069-sqrtx](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0070-climbing-stairs/) | Easy |
 | [0096-unique-binary-search-trees](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0096-unique-binary-search-trees/) | Medium |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0224-basic-calculator](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0224-basic-calculator/) | Hard |
 | [0342-power-of-four](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0342-power-of-four/) | Easy |
 | [0754-reach-a-number](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0754-reach-a-number/) | Medium |
@@ -59,6 +60,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0020-valid-parentheses](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0020-valid-parentheses/) | Easy |
 | [0042-trapping-rain-water](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0042-trapping-rain-water/) | Hard |
 | [0144-binary-tree-preorder-traversal](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0173-binary-search-tree-iterator](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0173-binary-search-tree-iterator/) | Medium |
 | [0224-basic-calculator](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0224-basic-calculator/) | Hard |
 | [0225-implement-stack-using-queues](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0225-implement-stack-using-queues/) | Easy |
@@ -146,6 +148,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0120-triangle](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0120-triangle/) | Medium |
 | [0140-word-break-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0140-word-break-ii/) | Hard |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0198-house-robber](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0198-house-robber/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
