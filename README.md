@@ -24,6 +24,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0012-integer-to-roman](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0013-roman-to-integer/) | Easy |
 | [0066-plus-one](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0066-plus-one/) | Easy |
+| [0067-add-binary](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0067-add-binary/) | Medium |
 | [0069-sqrtx](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0070-climbing-stairs/) | Easy |
 | [0096-unique-binary-search-trees](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0096-unique-binary-search-trees/) | Medium |
@@ -55,6 +56,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0014-longest-common-prefix](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0014-longest-common-prefix/) | Easy |
 | [0020-valid-parentheses](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0020-valid-parentheses/) | Easy |
 | [0049-group-anagrams](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0049-group-anagrams/) | Medium |
+| [0067-add-binary](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0067-add-binary/) | Medium |
 | [0097-interleaving-string](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0097-interleaving-string/) | Medium |
 | [0139-word-break](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0139-word-break/) | Medium |
 | [0140-word-break-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0140-word-break-ii/) | Hard |
@@ -263,6 +265,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0067-add-binary](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0067-add-binary/) | Medium |
 | [0078-subsets](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0078-subsets/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0342-power-of-four](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0342-power-of-four/) | Easy |
@@ -290,6 +293,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [0067-add-binary](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0067-add-binary/) | Medium |
 | [0682-baseball-game](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0682-baseball-game/) | Easy |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Heap (Priority Queue)
