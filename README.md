@@ -33,6 +33,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0224-basic-calculator](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0224-basic-calculator/) | Hard |
 | [0342-power-of-four](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0342-power-of-four/) | Easy |
+| [0412-fizz-buzz](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0412-fizz-buzz/) | Easy |
 | [0754-reach-a-number](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0754-reach-a-number/) | Medium |
 | [0781-rabbits-in-forest](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0781-rabbits-in-forest/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0973-k-closest-points-to-origin/) | Medium |
@@ -65,6 +66,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0140-word-break-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0140-word-break-ii/) | Hard |
 | [0224-basic-calculator](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0224-basic-calculator/) | Hard |
 | [0242-valid-anagram](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0242-valid-anagram/) | Easy |
+| [0412-fizz-buzz](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0412-fizz-buzz/) | Easy |
 | [0420-strong-password-checker](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0420-strong-password-checker/) | Hard |
 | [0451-sort-characters-by-frequency](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0551-student-attendance-record-i](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0551-student-attendance-record-i/) | Easy |
@@ -313,6 +315,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0054-spiral-matrix](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0067-add-binary](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0067-add-binary/) | Medium |
+| [0412-fizz-buzz](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0412-fizz-buzz/) | Easy |
 | [0682-baseball-game](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0682-baseball-game/) | Easy |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Heap (Priority Queue)
