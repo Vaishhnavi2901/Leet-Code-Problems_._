@@ -51,6 +51,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0013-roman-to-integer](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0014-longest-common-prefix/) | Easy |
 | [0020-valid-parentheses](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0020-valid-parentheses/) | Easy |
+| [0049-group-anagrams](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0049-group-anagrams/) | Medium |
 | [0097-interleaving-string](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0097-interleaving-string/) | Medium |
 | [0140-word-break-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0140-word-break-ii/) | Hard |
 | [0224-basic-calculator](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0224-basic-calculator/) | Hard |
@@ -144,6 +145,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0039-combination-sum](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0039-combination-sum/) | Medium |
 | [0042-trapping-rain-water](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0042-trapping-rain-water/) | Hard |
 | [0046-permutations](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0046-permutations/) | Medium |
+| [0049-group-anagrams](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0049-group-anagrams/) | Medium |
 | [0054-spiral-matrix](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0066-plus-one](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0066-plus-one/) | Easy |
@@ -205,6 +207,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | ------- | ------- |
 | [0012-integer-to-roman](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0013-roman-to-integer/) | Easy |
+| [0049-group-anagrams](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0049-group-anagrams/) | Medium |
 | [0140-word-break-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0140-word-break-ii/) | Hard |
 | [0141-linked-list-cycle](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0141-linked-list-cycle/) | Easy |
 | [0146-lru-cache](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0146-lru-cache/) | Medium |
@@ -284,6 +287,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0015-3sum/) | Medium |
+| [0049-group-anagrams](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0049-group-anagrams/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0088-merge-sorted-array/) | Easy |
 | [0147-insertion-sort-list](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0147-insertion-sort-list/) | Medium |
 | [0506-relative-ranks](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0506-relative-ranks/) | Easy |
