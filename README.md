@@ -69,6 +69,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0225-implement-stack-using-queues](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0456-132-pattern](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0456-132-pattern/) | Medium |
 | [0682-baseball-game](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0682-baseball-game/) | Easy |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -179,6 +180,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0875-koko-eating-bananas](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1301-number-of-paths-with-max-score](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1301-number-of-paths-with-max-score/) | Hard |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1514-path-with-maximum-probability](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1901-find-a-peak-element-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1901-find-a-peak-element-ii/) | Medium |
@@ -381,6 +383,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0042-trapping-rain-water/) | Hard |
 | [0456-132-pattern](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0456-132-pattern/) | Medium |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 ## Ordered Set
 | Problem Name | Difficulty |
 | ------- | ------- |
