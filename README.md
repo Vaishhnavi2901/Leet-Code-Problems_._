@@ -56,6 +56,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0020-valid-parentheses](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0020-valid-parentheses/) | Easy |
 | [0049-group-anagrams](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0049-group-anagrams/) | Medium |
 | [0097-interleaving-string](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0097-interleaving-string/) | Medium |
+| [0139-word-break](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0139-word-break/) | Medium |
 | [0140-word-break-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0140-word-break-ii/) | Hard |
 | [0224-basic-calculator](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0224-basic-calculator/) | Hard |
 | [0551-student-attendance-record-i](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0551-student-attendance-record-i/) | Easy |
@@ -89,6 +90,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0097-interleaving-string](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0097-interleaving-string/) | Medium |
 | [0120-triangle](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0120-triangle/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0139-word-break](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0139-word-break/) | Medium |
 | [0140-word-break-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0140-word-break-ii/) | Hard |
 | [0198-house-robber](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0198-house-robber/) | Medium |
 | [0322-coin-change](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0322-coin-change/) | Medium |
@@ -166,6 +168,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0120-triangle](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0120-triangle/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0139-word-break](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0139-word-break/) | Medium |
 | [0140-word-break-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0140-word-break-ii/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0198-house-robber](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0198-house-robber/) | Medium |
@@ -229,6 +232,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | [0012-integer-to-roman](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0013-roman-to-integer/) | Easy |
 | [0049-group-anagrams](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0049-group-anagrams/) | Medium |
+| [0139-word-break](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0139-word-break/) | Medium |
 | [0140-word-break-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0140-word-break-ii/) | Hard |
 | [0141-linked-list-cycle](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0141-linked-list-cycle/) | Easy |
 | [0146-lru-cache](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0146-lru-cache/) | Medium |
@@ -369,6 +373,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0070-climbing-stairs/) | Easy |
+| [0139-word-break](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0139-word-break/) | Medium |
 | [0140-word-break-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0140-word-break-ii/) | Hard |
 ## Shortest Path
 | Problem Name | Difficulty |
@@ -437,6 +442,7 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0014-longest-common-prefix/) | Easy |
+| [0139-word-break](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0139-word-break/) | Medium |
 | [0140-word-break-ii](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0140-word-break-ii/) | Hard |
 ## Queue
 | Problem Name | Difficulty |
@@ -475,4 +481,8 @@ My LeetCode solutions in Python, covering Data Structures and Algorithms (DSA). 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+## Brute-Force Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0139-word-break](https://github.com/Vaishhnavi2901/Leet-Code-Problems_._/tree/main/0139-word-break/) | Medium |
 <!---LeetCode Topics End-->
